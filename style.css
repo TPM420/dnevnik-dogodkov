@@ -80,6 +80,17 @@ li button {
   border: 1px solid #e0c36c;
 }
 
+.kocka {
+  padding: 1rem;
+  backround: var(--ozadje);
+  border: 1px solid var(--rob);
+  border-radius: 6px;
+}
+
+.kocka ul { margin: 0 }                   /* brskalnik seznamu sam doda zgornji in spodnji rob */
+.kocka p { margin: 0 }                   /* enako odstavku s sporočilom »Ni še dogodkov« */
+li:last-child {border-bottom: none; }    /* zadnja vrstica ne potrebuje črte, ker je spodaj že rob okvirja */
+
 @media (min-width: 36rem) {
   form { grid-template-columns: 6rem 1fr; align-items: center; }
   form button { grid-column: 2; justify-self: start; }
