@@ -82,7 +82,7 @@ li button {
 
 .kocka {
   padding: 1rem;
-  backround: var(--ozadje);
+  background: var(--ozadje);
   border: 1px solid var(--rob);
   border-radius: 6px;
 }
