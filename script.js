@@ -24,7 +24,7 @@ function nalozi() {
 
 // localStorage hrani samo besedilo, zato seznam pretvorimo v JSON.
 function shrani() {
-  localStorage.setItem(KLJUC, dogodki);
+  localStorage.setItem(KLJUC, JSON,stringify(dogodki));
 }
 
 function dodajDogodek(naziv, datum) {
