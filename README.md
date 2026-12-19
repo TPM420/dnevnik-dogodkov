@@ -46,9 +46,10 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
 ### Dnevnik rabe AI
 | Datum | Orodje | Povzetek poziva | Kaj sem prevzel | Kako sem preveril |
-| 18. 12. 2026 | Claude Opus 5.5 med. (Anthropic) | Poslal posnetek konzole z napako; prosil za razlago napake in pomoč pri odpravi| Razlago vzroka napak ter predlagane popravke, ki sem jih sam vnesel v kodo | Popravke potisnil na GitHub Pages in preveril v DevTools (Console, Sources, Application → Local Storage) |
+|---|---|---|---|---|
+| 18. 12. 2026 | Claude Opus 5.5 med. (Anthropic) | Poslal posnetek konzole z napako; prosil za razlago napake in pomoč pri odpravi | Razlago vzroka napak ter predlagane popravke, ki sem jih sam vnesel v kodo | Popravke potisnil na GitHub Pages in preveril v DevTools (Console, Sources, Application → Local Storage) |
 | 18.–19. 12. 2026 | Claude Opus 5.5 med. (Anthropic) | Vprašal, zakaj se dogodki ne razvrstijo po datumu, razlago napake in pomoč pri odpravi napake | Popravek urejanja (napaka 3) in postopek testiranja z namensko izbranimi podatki | Ročno testiral z dogodki v pomešanem vrstnem redu |
-| 18. 12. 2026 | Claude Opus 5.5 med. (Anthropic) | Prosil za oblikovanje seznama dogodkov v okvirju, kot ga ima obrazec ter razlago kode | CSS razred `.kocka` in ovojni `<div>` v HTML | Vizualno preveril na objavljeni strani |
+| 18. 12. 2026 | Claude Opus 5.5 med. (Anthropic) | Prosil za oblikovanje seznama dogodkov v okvirju, kot ga ima obrazec, ter razlago kode | CSS razred `.kocka` in ovojni `<div>` v HTML | Vizualno preveril na objavljeni strani |
 
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
